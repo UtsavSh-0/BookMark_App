@@ -7,19 +7,19 @@ Bookmark is a simple and user-friendly Android app that helps you save, organize
 ## 📱 Screenshots
 
 ### Splash Screen
-![Bookmark Splash Screen](images/Screenshot_20261225_201728.webp)
+![Splash Screen](images/Screenshot_20261225_201728.png)
 
-### My Bookmarks — Empty State
-![My Bookmarks Empty Screen](images/Screenshot_20261225_201736.webp)
+### My Bookmarks
+![Empty Bookmarks](images/Screenshot_20261225_201736.png)
 
 ### Bookmark Added
-![Bookmark Added](images/Screenshot_20261225_201816.webp)
+![Bookmark Added](images/Screenshot_20261225_201816.png)
 
 ### Edit Bookmark
-![Edit Bookmark](images/Screenshot_20261225_201825.webp)
+![Edit Bookmark](images/Screenshot_20261225_201825.png)
 
 ### Dark Mode
-![Bookmark Dark Mode](images/Screenshot_20261225_201910.webp)
+![Dark Mode](images/Screenshot_20261225_201910.png)
 
 ## ✨ Features
 
